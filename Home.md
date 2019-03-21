@@ -1,6 +1,6 @@
-# Lab 9
+# Lab 10
 
-# By: Joe Dvorak
+# By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
 
