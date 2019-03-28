@@ -1,17 +1,18 @@
-# Lab 10
+# Lab 10 - Android App
 
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
-
+-What does it do? how will it be used and by whom?
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 
 # Materials
+- Android Motorola Z Cell Phone
+- App Inventor
+- Surface Pro 3 Laptop
 
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-
-# Assembly Procedures
+# Assembly Procedures (walk through code)
 
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
