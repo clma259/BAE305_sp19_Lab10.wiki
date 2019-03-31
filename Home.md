@@ -3,9 +3,7 @@
 # By: Whitney Phelps, Cameron Magolan, & Katie Ricciardi
 
 # Summary
--What does it do? how will it be used and by whom?
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The goal of lab 10 was to design an Android app using App Inventor and to verify its functionality on a real phone. Therefore, we designed a dice rolling app. We were able to customize the app to our liking by varying background colors, text colors, and object placements. The app has a big heading, a random number generating output, and a picture of dice for our button. When the pair of dice are clicked on, it randomly spits out a number from 2 to 12 to signify your roll. Our app can be used by anyone who plays any card, board, or drinking game that requires the roll of two dice.   
 
 # Materials
 - Android Motorola Z Cell Phone
