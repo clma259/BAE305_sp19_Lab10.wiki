@@ -12,7 +12,12 @@ The goal of lab 10 was to design an Android app using App Inventor and to verify
 
 # Assembly Procedures (walk through code)
 
-To create our rolling dice app, we used the "Designer" section of the MIT App Inventor and put four labels with the text "Ladies and Gentlemen,", "Boys and Girls,", so as to address our consumers in an inclusive and festive manner, "Roll That Dice!" to incorporate the name of the game into the usage of the app, and "Tap dat dice" to provide humor and instruction. The third label also provides a first instruction so the consumer is not confused with the point of the app. We then added the most crucial component to our app: the button. Because the button can be customized on the MIT App Inventor, our group decided to have some fun (because, naturally, the more fun put into n app, the more the consumer will have playing the app) so we inserted a picture of dice with the same color background as our app screen so that the consumer can click a picture of dice and "Roll That Dice!". 
+To create our rolling dice app, we used the "Designer" section of the MIT App Inventor and put four labels with the text "Ladies and Gentlemen,", "Boys and Girls,", so as to address our consumers in an inclusive and festive manner, "Roll That Dice!" to incorporate the name of the game into the usage of the app, and "Tap dat dice" to provide humor and instruction. 
+
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/4%20labels.JPG" align="center" height="150" ></a> 
+
+
+The third label also provides a first instruction so the consumer is not confused with the point of the app. We then added the most crucial component to our app: the button. Because the button can be customized on the MIT App Inventor, our group decided to have some fun (because, naturally, the more fun put into an app, the more the consumer will have playing the app) so we inserted a picture of dice with the same color background as our app screen so that the consumer can click a picture of dice and "Roll That Dice!". 
 
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/dice%20dice%20bebe.jpg" align="center" height="150" ></a>
 
