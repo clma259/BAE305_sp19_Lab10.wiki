@@ -12,17 +12,18 @@ The goal of lab 10 was to design an Android app using App Inventor and to verify
 
 # Assembly Procedures (walk through code)
 
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-1. This is step 1.
-2. This is step 2.
-3. This is step 3.
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
+To create our rolling dice app, we used the "Designer" section of the MIT App Inventor and put four labels with the text "Ladies and Gentlemen,", "Boys and Girls,", so as to address our consumers in an inclusive and festive manner, "Roll That Dice!" to incorporate the name of the game into the usage of the app, and "Tap dat dice" to provide humor and instruction. The third label also provides a first instruction so the consumer is not confused with the point of the app. We then added the most crucial component to our app: the button. Because the button can be customized on the MIT App Inventor, our group decided to have some fun (because, naturally, the more fun put into n app, the more the consumer will have playing the app) so we inserted a picture of dice with the same color background as our app screen so that the consumer can click a picture of dice and "Roll That Dice!" We then inserted a fifth and final label that would produce a number from 2-12 randomly after the button was clicked. We achieved this by using the "Blocks" section of the MIT App Inventor. We used three blocks  "when Dice pic .Click do", "set Number? . Text to" and "random integer from 2 to 12" which told our app to produce text in our label as a random integer from 2-12 when the Dice picture was clicked. 
 
 # Test Equipment
 
-List multimeters and other equipment used for testing and creating results.
+- Design section of MIT App Inventor
+- Blocks section of MIT App Inventor
+- Screen1
+- 5 labels
+- 1 button
+- 1 picture insert
+- 3 blocks
+
 
 # Test Procedures
 
