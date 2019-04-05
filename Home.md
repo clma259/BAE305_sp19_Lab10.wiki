@@ -41,8 +41,8 @@ We then inserted a fifth and final label that would produce a number from 2-12 r
 How did you test the system to get your results
 
 # Test Results
+Our app worked the correct way we set it up as outlined in the assembly procedures.
 
-What are your results?
 
 # Discussion
 
