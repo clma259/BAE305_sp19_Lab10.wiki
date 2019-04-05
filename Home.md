@@ -42,9 +42,7 @@ How did you test the system to get your results
 
 # Test Results
 Our app worked the correct way we set it up as outlined in the assembly procedures.
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/this%20one.jpg" align="center" height="150" ></a>
-
-<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/this%20one%202.jpg" align="center" height="150" ></a>
+<a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/this%20one.jpg" align="left" height="400" ></a><a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/this%20one%202.jpg" align="right" height="400" ></a>
 
 # Discussion
 
