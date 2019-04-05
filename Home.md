@@ -37,13 +37,12 @@ We then inserted a fifth and final label that would produce a number from 2-12 r
 
 
 # Test Procedures
-
-How did you test the system to get your results
+To test our app, we downloaded it to our Android and then tried tapping the picture of the dice to see if it produced a random number. At first, it did not, but we adjusted the "Blocks" section and then tested the app again and it worked.   
 
 # Test Results
-Our app worked the correct way we set it up as outlined in the assembly procedures.
+Our app worked the correct way we set it up as outlined in the assembly procedures.   
+
 <a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/this%20one.jpg" align="left" height="400" ></a><a href="url"><img src="https://github.com/clma259/BAE305_sp19_Lab10/blob/master/this%20one%202.jpg" align="right" height="400" ></a>
 
 # Discussion
-
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+We chose to make the app as fun and interactive as possible while still having an easy function. In doing this, we chose to keep a simple background and text but used fun wording and a picture to make it more user-friendly. 
